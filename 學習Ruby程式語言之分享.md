@@ -13,3 +13,7 @@
 
 也在今年因緣際會之下，來到5倍紅寶石公司，重新磨練我所欠缺的技術以及把Ruby、Rails的基礎在重新鍛鍊一次，好佳在這個選擇是對的，在這個月我自認有很大的突破，就是終於把MVC概念的去了解了。
 ![](https://railsbook.tw/images/chapter10/mvc.png)
+
+透過龍哥的解說，我的心中已經有這個MVC的概念了，也不用一直去想到底是要先產生Controller先還是Model，又或者是先產生一個Routes，按照這個MVC的概念，心裡就會一清二楚，也因為在Rails的世界裡，有2個很重要的設計原則。
+* 「不做重複的事」（Don't Repeat Yourself）
+* 「慣例優於設定」（Convention Over Configuration）
