@@ -6,3 +6,5 @@
 
 * Rails Gems 介紹
   * [Rails Gems 介紹 1](https://github.com/showlovezz/LearnArticle/wiki/Rails-Gems-%E4%BB%8B%E7%B4%B9---1)
+* 為你自己學 Ruby on Rails 重點摘錄
+  * 2~4章重點整理
