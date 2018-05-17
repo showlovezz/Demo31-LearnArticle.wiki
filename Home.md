@@ -11,3 +11,5 @@
   * [第二到第四章重點整理](https://github.com/showlovezz/Demo31-LearnArticle/wiki/2~4%E7%AB%A0%E9%87%8D%E9%BB%9E%E6%95%B4%E7%90%86)
   * [第五章到第七章重點整理](https://github.com/showlovezz/Demo31-LearnArticle/wiki/%E7%AC%AC%E4%BA%94%E7%AB%A0%E5%88%B0%E7%AC%AC%E4%B8%83%E7%AB%A0%E9%87%8D%E9%BB%9E%E6%95%B4%E7%90%86)
   * [第八章重點整理](https://github.com/showlovezz/Demo31-LearnArticle/wiki/%E7%AC%AC%E5%85%AB%E7%AB%A0%E9%87%8D%E9%BB%9E%E6%95%B4%E7%90%86)
+  * [第十章 Model、View、Controller 三分天下重點整理](https://github.com/showlovezz/Demo31-LearnArticle/wiki/%E7%AC%AC%E5%8D%81%E7%AB%A0-Model%E3%80%81View%E3%80%81Controller-%E4%B8%89%E5%88%86%E5%A4%A9%E4%B8%8B%E9%87%8D%E9%BB%9E%E6%95%B4%E7%90%86)
+  * [第十一章 Routes 重點整理](https://github.com/showlovezz/Demo31-LearnArticle/wiki/%E7%AC%AC%E5%8D%81%E4%B8%80%E7%AB%A0-Routes-%E9%87%8D%E9%BB%9E%E6%95%B4%E7%90%86)
