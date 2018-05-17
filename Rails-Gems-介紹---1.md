@@ -9,3 +9,5 @@
   * 第二點是說：路由設定首頁。
   * 第三點是說：在共同樣板中，加入動態提示訊息。(第四點請忽略)
   * 第五點是說：產生 devise 提供的預設樣板，以便進一步客製化。
+  * 輸入第五點 `rails g devise:views`，產生 devise 提供的預設樣板，以便進一步客製化。sever 請記得要重啟。
+  * 使用 devise 提供的指令來產生 User Model，輸入 `rails generate devise user`。
