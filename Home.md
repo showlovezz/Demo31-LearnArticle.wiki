@@ -8,3 +8,5 @@
   * [Rails Gems 介紹 1](https://github.com/showlovezz/LearnArticle/wiki/Rails-Gems-%E4%BB%8B%E7%B4%B9---1)
 * 為你自己學 Ruby on Rails 重點摘錄
   * [第二到第四章重點整理](https://github.com/showlovezz/Demo31-LearnArticle/wiki/2~4%E7%AB%A0%E9%87%8D%E9%BB%9E%E6%95%B4%E7%90%86)
+  * [第五章到第七章重點整理](https://github.com/showlovezz/Demo31-LearnArticle/wiki/%E7%AC%AC%E4%BA%94%E7%AB%A0%E5%88%B0%E7%AC%AC%E4%B8%83%E7%AB%A0%E9%87%8D%E9%BB%9E%E6%95%B4%E7%90%86)
+  * [第八章重點整理](https://github.com/showlovezz/Demo31-LearnArticle/wiki/%E7%AC%AC%E5%85%AB%E7%AB%A0%E9%87%8D%E9%BB%9E%E6%95%B4%E7%90%86)
