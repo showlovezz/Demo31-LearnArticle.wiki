@@ -13,3 +13,7 @@
   * 使用 devise 提供的指令來產生 User Model，輸入 `rails generate devise user`。
   * 請在 devise_create_user.rb 裡新增一個 `t.string :role` 來驗證是否admin。
   * 都設定好，請記得輸入 `rails db:migrate`
+  * 在 controller 加入認證程序，`before_action :authenticate_user!`，登入後就要註冊才可以使用。
+  * 在 共用 view/layouts/applications.html.erb 加入給使用者的提示訊息：
+    * `<p class="notice"><%= notice %></p>`
+    * `<p class="alert"><%= alert %></p>`
