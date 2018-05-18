@@ -17,3 +17,16 @@
   * 在 共用 view/layouts/applications.html.erb 加入給使用者的提示訊息：
     * `<p class="notice"><%= notice %></p>`
     * `<p class="alert"><%= alert %></p>`
+* bootstrap (這裡是指最新的 4 版本)
+  * 意思：一種 CSS 框架
+  * [詳細用法](https://github.com/twbs/bootstrap-rubygem)
+  * 用法：
+    * 改用 @import 載入 Bootstrap CSS，在`app/assets/stylesheets/application.scss`輸入`@import "bootstrap";`
+    * 移除 `*= require` and `*= require_tree`
+    * 將 `application.css` 改檔名，改成 `application.scss`
+  * 安裝並設定 Bootstrap JavaScript，安裝 gem `gem 'jquery-rails'`，執行 `bundle`
+  * 在 * application.js 輸入
+    * //= require jquery3
+    * //= require popper
+    * //= require bootstrap-sprockets
+  * 請記得重啟 sever
