@@ -11,3 +11,6 @@
 * `redirect_to` 與 `render` 有何不同： 
   * redirect_to 會重新前往一個新頁面。
   * render 會去借一個現有的網頁，裡面的值都會保留不動。
+* 在 Rails 專案裡面，掛載 Css 按鈕屬性，請輸入：
+  * `class: "btn btn-outline-warning"`。
+  * 而不是`class="btn btn-outline-warning"`。
