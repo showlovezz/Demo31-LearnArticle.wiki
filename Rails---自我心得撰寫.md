@@ -8,3 +8,6 @@
   * collection 方法，是用 Get 的方法，得到一個新的頁面。
   * member 方法，是帶有一個 id 的值，然後在現有的一個頁面，做一個動作是用 Post 或 Get 的方法。
 * 目前瀏覽器就只有 Get 及 Post 兩種方法。
+* `redirect_to` 與 `render` 有何不同： 
+  * redirect_to 會重新前往一個新頁面。
+  * render 會去借一個現有的網頁，裡面的值都會保留不動。
