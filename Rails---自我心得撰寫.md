@@ -6,4 +6,4 @@
 * 如在 Rails 專案裡新增 css 屬性及用法，請新增`stylt.scss`檔案，並且要在`application.scss`掛載`@import "style.scss";`。
 * Routes
   * collection 方法，是用 Get 的方法，得到一個新的頁面。
-  * member 方法，是帶有一個 id 的值，然後在現有的一個頁面，做一個動作是用 Post 或 Get 的方法，。
+  * member 方法，是帶有一個 id 的值，然後在現有的一個頁面，做一個動作是用 Post 或 Get 的方法。
