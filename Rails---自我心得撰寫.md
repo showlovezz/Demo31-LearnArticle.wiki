@@ -14,3 +14,4 @@
 * 在 Rails 專案裡面，掛載 Css 按鈕屬性，請輸入：
   * `class: "btn btn-outline-warning"`。
   * 而不是`class="btn btn-outline-warning"`。
+  * 一律都是用`class:`掛載 CSS 屬性。
